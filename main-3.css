@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  font-family: sans-serif;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 149px;
+}
+.link {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.link a {
+  text-decoration: none;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #525252;
+}
+.link a:hover {
+  color: black;
+}
+.btn button {
+  padding: 11px 38px;
+  border-radius: 100px;
+  padding-top: 14px;
+  padding-right: 25px;
+  padding-bottom: 14px;
+  padding-left: 25px;
+  border-width: 1px;
+  cursor: pointer;
+}
+.btn-1 {
+  border: 1px solid #ffd67e;
+  background: none;
+}
+.btn-2 {
+  background-color: #ffd67e;
+  border: none;
+}
+.box {
+  text-align: center;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.box-1 {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 40px;
+  padding: 60px 49px;
+}
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 50px;
+}
+.box-3 {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 50px;
+}
+.box-4 {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 30px;
+}
+.box-3 button {
+  padding: 10px 9px;
+  border-radius: 100px;
+  padding: 10px;
+  border: none;
+  background-color: #ffd67e;
+  cursor: pointer;
+}
+footer {
+  width: 100%;
+  height: 440px;
+  background-color: black;
+  margin-top: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 130px 100px;
+}
+.car-30 h1 {
+  font-size: 45px;
+  line-height: 150%;
+  color: white;
+}
+
+.car-30 span {
+  background: linear-gradient(90deg, #ffd67e 0%, #2c271e 64.81%);
+  background-clip: text;
+  color: transparent;
+}
+.car-31 h3 {
+  color: #ffd67e;
+}
+.car-32 h2 {
+  color: #ffd67e;
+}
+.car-32 input {
+  width: 272px;
+  height: 51px;
+  border-radius: 100px;
+  padding-top: 22px;
+  padding-right: 194px;
+  padding-bottom: 22px;
+  padding-left: 44px;
+  border-width: 1px;
+}
+.car-32 button {
+  width: 156px;
+  height: 59px;
+  border-radius: 91.33px;
+  padding-top: 9px;
+  padding-right: 21px;
+  padding-bottom: 9px;
+  padding-left: 21px;
+  background: #ffd67e;
+  cursor: pointer;
+}
